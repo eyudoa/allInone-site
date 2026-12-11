@@ -1,2 +1,0 @@
-# allInone-site
-index
